@@ -43,26 +43,13 @@ Project talimat şablonu: [`PROJECT_INSTRUCTIONS.md`](./PROJECT_INSTRUCTIONS.md)
 
 MIT. Dilediğin gibi kullan, çoğalt, uyarlat.
 
-## Seri
-
-"Türkçe Profesyoneller İçin Claude Skills" serisi:
-
-1. Öğretmenler — ✅
-2. Müşteri Hizmetleri
-3. Finans / Bütçe
-4. İK
-5. **Yöneticiler — ✅ (bu repo)**
-6. Satış
-7. Proje Yöneticileri — ✅
-8. Operasyon
-9. Mali Müşavirler
 
 ## İletişim
 
-- Blog: bahadir.bearblog.dev
+- Blog: https://bahadir.digital
 - LinkedIn: linkedin.com/in/bahadireren
 - Instagram (kişisel): instagram.com/bahadir.digital
 - Instagram (iş/AI): instagram.com/ofiste.ai
-- X: x.com/bahadireren_tr
+- X: x.com/bahadir_digital
 - Claude.ai Türkiye WhatsApp: chat.whatsapp.com/I2763pKIpmS9xADAHLaGPE
 - E-posta: bahadireren@gmail.com
